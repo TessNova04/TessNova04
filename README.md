@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there,👋
 
-<!--
-**TessNova04/TessNova04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Testimony Adaramola, i am a **Data Analyst**, and turn complex data into clear insights to drive growth and decision making.
 
-Here are some ideas to get you started:
+Data Analyst | Web2 & Web3 Analytics | SQL | Excel | Power BI | Tableau
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+---
+
+## 🚀 About Me
+- 🎓 Law Graduate turned Data Analyst bridging Web2 and Web3.
+- 📊 Skilled in SQL, Excel, Power BI, Tableau, and data storytelling.
+- 🌐 Passionate about DeFi, blockchain analytics, and decentralized ecosystems.
+- 💼 Open to remote roles and global opportunities.
+
+---
+
+## 🛠️ Skills & Tools
+
+- Languages: SQL  
+- Data Visualization: Tableau, Power BI, Excel  
+- Web3 Analytics: Dune, Flipside  
+- Other Tools: GitHub  
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: [linkedin.com/in/testimony-adaramola-6684921b5](https://www.linkedin.com/in/testimony-adaramola-6684921b5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)  
+- Twitter (Web3 Content): (https://x.com/cryptonova04]
+
+
+
+
